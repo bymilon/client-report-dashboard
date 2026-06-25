@@ -1,0 +1,6 @@
+{
+  "name": "Client Report Dashboard",
+  "description": "A meticulous recreation of a client report dashboard interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
