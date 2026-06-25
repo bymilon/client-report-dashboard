@@ -9,6 +9,8 @@
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-yellow.svg?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/milonspace)
 [![X Follow](https://img.shields.io/badge/Follow-%40milonspace-black.svg?style=flat&logo=x)](https://x.com/milonspace)
 
+![Client Report Dashboard](https://cr-dash.kernelmvp.com/github.jpg)
+
 Client Report Dashboard is a calm, meticulous, and breathable enterprise SaaS database and report builder UI. Designed with a craftsman's approach, it leverages subtle gradients, soft pill radiuses, and bespoke spacing to present dense data without visual clutter.
 
 Developed and maintained by **Milon Biswas** ([@milonspace on X](https://x.com/milonspace)).
