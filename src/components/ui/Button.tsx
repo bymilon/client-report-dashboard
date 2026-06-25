@@ -27,6 +27,7 @@ export function Button({
 
 interface IconButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   icon: React.ReactNode;
+  className?: string;
 }
 
 export function IconButton({ icon, className, ...props }: IconButtonProps) {

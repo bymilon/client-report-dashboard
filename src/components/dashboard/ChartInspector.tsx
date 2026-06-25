@@ -11,7 +11,7 @@ import {
 
 export function ChartInspector() {
   return (
-    <div className="w-[280px] h-full p-5 border-l border-dash-border overflow-y-auto">
+    <div className="hidden xl:block w-[280px] h-full p-5 border-l border-dash-border overflow-y-auto">
       <div className="mb-6">
         <div className="text-[14px] font-semibold text-dash-text mb-3">
           Chart type
@@ -49,13 +49,13 @@ export function ChartInspector() {
           Trendline
         </div>
         <div className="space-y-3">
-          <label className="flex items-center gap-3">
+          <label className="flex items-center gap-3 cursor-pointer">
             <div className="w-[18px] h-[18px] rounded-[4px] border border-dash-border bg-white shadow-sm flex items-center justify-center"></div>
             <span className="text-[14px] text-dash-text-muted">
               Exponential
             </span>
           </label>
-          <label className="flex items-center gap-3">
+          <label className="flex items-center gap-3 cursor-pointer">
             <div className="w-[18px] h-[18px] rounded-[4px] border border-dash-border bg-white shadow-sm flex items-center justify-center"></div>
             <span className="text-[14px] text-dash-text-muted">Linear</span>
           </label>

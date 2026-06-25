@@ -16,7 +16,7 @@ const dataFields = [
 
 export function DataFieldsPanel() {
   return (
-    <div className="w-[285px] flex flex-col h-full border-r border-dash-border">
+    <div className="hidden md:flex w-[285px] flex-col h-full border-r border-dash-border">
       <div className="p-5 flex-1 overflow-y-auto">
         <div className="mb-8">
           <div className="text-[12px] font-medium text-[#b5b5b2] uppercase tracking-wider mb-3">
@@ -51,9 +51,9 @@ export function DataFieldsPanel() {
       </div>
 
       <div className="p-5 mt-auto">
-        <Button variant="primary" className="w-full">
-          <Plus className="w-4 h-4" />
-          Add fields
+        <Button variant="primary" className="w-full gap-[8px]">
+          <Plus className="w-[16px] h-[16px] stroke-[1.5]" />
+          <span className="leading-none mt-[1px]">Add fields</span>
         </Button>
       </div>
     </div>

@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowLeft, ArrowRight, Minimize2, Maximize2, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Minimize2, Maximize2, X, Menu } from "lucide-react";
 import { IconButton } from "../ui/Button";
 
 export function TopBar() {
@@ -7,6 +7,10 @@ export function TopBar() {
     <div className="h-[60px] flex items-center px-[18px] border-b border-transparent">
       <div className="flex items-center gap-2">
         <div className="flex items-center gap-1">
+          <IconButton
+            icon={<Menu className="w-4 h-4" />}
+            className="lg:hidden w-8 h-8 rounded-full mr-2"
+          />
           <IconButton
             icon={<ArrowLeft className="w-4 h-4" />}
             className="w-8 h-8 rounded-full"
@@ -16,7 +20,7 @@ export function TopBar() {
             className="w-8 h-8 rounded-full border-transparent shadow-none bg-transparent"
           />
         </div>
-        <div className="ml-4 flex items-center text-[14px]">
+        <div className="hidden sm:flex ml-4 items-center text-[14px]">
           <span className="text-dash-text-muted">Home</span>
           <span className="mx-2 text-dash-icon">/</span>
           <span className="text-dash-text font-medium">Client report</span>

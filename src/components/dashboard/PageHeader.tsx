@@ -10,11 +10,11 @@ import { Button, IconButton } from "../ui/Button";
 
 export function PageHeader() {
   return (
-    <div className="h-[62px] flex items-center justify-between px-[18px]">
+    <div className="h-auto min-h-[62px] py-3 flex flex-wrap items-center justify-between px-[18px] gap-3">
       <h1 className="text-[18px] font-semibold text-dash-text">
         Client report
       </h1>
-      <div className="flex items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         <IconButton
           icon={<Link2 className="w-4 h-4" />}
           className="rounded-full w-8 h-8"

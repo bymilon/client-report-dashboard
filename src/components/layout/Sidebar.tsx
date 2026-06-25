@@ -47,16 +47,16 @@ export function Sidebar() {
   const [expandedDb, setExpandedDb] = useState<string | null>("Clients");
 
   return (
-    <div className="w-[283px] flex-shrink-0 bg-dash-sidebar border-r border-dash-border flex flex-col h-screen overflow-hidden">
-      <div className="px-4 py-4 flex items-center gap-3 border-b border-transparent">
-        <div className="w-8 h-8 rounded-md bg-white border border-dash-border shadow-sm flex items-center justify-center overflow-hidden">
+    <div className="hidden lg:flex w-[283px] flex-shrink-0 bg-dash-sidebar border-r border-dash-border flex-col h-screen overflow-hidden">
+      <button className="w-full px-4 py-4 flex items-center gap-3 border-b border-transparent hover:bg-black/5 cursor-pointer text-left transition-colors">
+        <div className="w-8 h-8 rounded-md bg-white border border-dash-border shadow-sm flex items-center justify-center overflow-hidden flex-shrink-0">
           <div className="w-5 h-5 bg-dash-primary rounded-sm opacity-20"></div>
         </div>
-        <span className="font-semibold text-[15px]">White Duck</span>
-        <div className="ml-auto w-5 h-5 rounded border border-dash-border flex items-center justify-center bg-white shadow-sm text-dash-text-muted">
+        <span className="font-semibold text-[15px] text-dash-text flex-1 truncate">White Duck</span>
+        <div className="w-5 h-5 rounded border border-dash-border flex items-center justify-center bg-white shadow-sm text-dash-text-muted flex-shrink-0">
           <ChevronDown className="w-3 h-3" />
         </div>
-      </div>
+      </button>
 
       <nav className="flex flex-col mt-2">
         {primaryNav.map((item) => (
@@ -85,10 +85,12 @@ export function Sidebar() {
               onClick={() =>
                 setExpandedDb(expandedDb === db.name ? null : db.name)
               }
-              className="w-full h-[36px] px-6 flex items-center gap-3 text-[15px] text-[#5f5f5c] hover:bg-black/5"
+              className={`w-full h-[36px] px-6 flex items-center gap-3 text-[15px] hover:bg-black/5 ${expandedDb === db.name ? "text-dash-text font-medium" : "text-[#5f5f5c]"}`}
             >
-              <div className="w-4 h-4 rounded-full flex items-center justify-center bg-white shadow-sm border border-black/5">
-                <div className={`w-3 h-3 rounded-full ${db.color}`}></div>
+              <div
+                className={`w-5 h-5 rounded flex items-center justify-center ${expandedDb === db.name ? "text-dash-primary" : "text-dash-icon"}`}
+              >
+                <Layers className="w-[18px] h-[18px]" />
               </div>
               <span className="flex-1 text-left">{db.name}</span>
             </button>
